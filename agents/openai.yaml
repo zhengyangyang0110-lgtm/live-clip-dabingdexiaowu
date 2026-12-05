@@ -1,0 +1,4 @@
+interface:
+  display_name: "直播连麦切片 · 大兵的小屋"
+  short_description: "挑出直播里的精彩对话，制作手写字幕、黑金封面和可编辑短片"
+  default_prompt: "用 $live-clip-dabingdexiaowu 从这段直播挑出最精彩的 30 秒，剪好后在这里预览。"
